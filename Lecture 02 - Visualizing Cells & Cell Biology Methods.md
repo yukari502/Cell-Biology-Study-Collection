@@ -49,16 +49,20 @@ flowchart TD
 
 ### 1. 放大倍数 (Magnification) vs 分辨率 (Resolution)
 - **放大倍数**：图像尺寸与物体真实尺寸的比值（普通光镜：目镜 10x $\times$ 物镜 100x $\approx$ 最大 1000 倍）。
-- **分辨率 ($d$)**：光学系统能够清晰分辨两个相邻质点的**最小极限距离**。$d$ 值越小，分辨率越高。
+- **分辨率 ($d$)**：光学系统能够清晰分辨两个相邻质点的**最小极限距离**。$`d`$ 值越小，分辨率越高。
 
 ### 2. 阿贝极限与瑞利判据 (Abbe's Diffraction Limit)
 由 Ernst Abbe 于 1873 年建立的光学衍射极限公式：
+
 $$d = \frac{0.61 \lambda}{\text{NA}} = \frac{0.61 \lambda}{n \sin \alpha}$$
+
 - $\lambda$：照明光波长（可见光约为 $400 \sim 700\ \text{nm}$）；
 - $n$：透镜与标本间介质的折射率（空气 $n=1.0$，香柏油 $n=1.515$）；
-- $\alpha$：物镜半孔径角；$\text{NA} = n \sin \alpha$ 为**数值孔径 (Numerical Aperture)**。
-- **物理推论**：使用最短波长可见光（紫光 $\lambda \approx 400\ \text{nm}$）配合高 NA 油镜（$\text{NA} \approx 1.4$），传统光学显微镜理论极限分辨能力约为：
+- $\alpha$：物镜半孔径角；$`\text{NA} = n \sin \alpha`$ 为**数值孔径 (Numerical Aperture)**。
+- **物理推论**：使用最短波长可见光（紫光 $\lambda \approx 400\ \text{nm}$）配合高 NA 油镜（$`\text{NA} \approx 1.4`$），传统光学显微镜理论极限分辨能力约为：
+
   $$d_{\text{limit}} \approx \frac{0.61 \times 400}{1.4} \approx 200\ \text{nm}\ (0.2\ \mu\text{m})$$
+
 - 任何小于 $200\ \text{nm}$ 的细胞结构（如核糖体 25 nm、细胞骨架微管直径 25 nm、生物膜厚度 5-7 nm）在普通光镜下均呈现为衍射斑而无法分辨。
 
 ---

@@ -18,10 +18,10 @@
   - [4. 生理调控案例：NF-AT 转录因子的入核开关](#4-生理调控案例nf-at-转录因子的入核开关)
 - [三、线粒体与质体的跨膜转运 (Mitochondrial & Plastid Import)](#三线粒体与质体的跨膜转运-mitochondrial--plastid-import)
   - [1. 线粒体四种亚结构定位途径 (TOM, TIM23, TIM22, SAM, OXA)](#1-线粒体四种亚结构定位途径-tom-tim23-tim22-sam-oxa)
-  - [2. 驱动线粒体转运的双重能量机制 ($\Delta\psi$ 与 mtHsp70 动力冲程)](#2-驱动线粒体转运的双重能量机制-deltapsi-与-mthsp70-动力冲程)
+  - [2. 驱动线粒体转运的双重能量机制 ($`\Delta\psi`$ 与 mtHsp70 动力冲程)](#2-驱动线粒体转运的双重能量机制-deltapsi-与-mthsp70-动力冲程)
   - [3. 叶绿体转运与类囊体腔的四大分选途径 (TOC/TIC, Sec, TAT)](#3-叶绿体转运与类囊体腔的四大分选途径-toctic-sec-tat)
 - [四、过氧化物酶体蛋白转运与生物发生 (Peroxisomes)](#四过氧化物酶体蛋白转运与生物发生-peroxisomes)
-  - [1. 生理功能：过氧化氢解毒、极长链脂肪酸 $\beta$-氧化与缩醛磷脂合成](#1-生理功能过氧化氢解毒极长链脂肪酸-beta-氧化与缩醛磷脂合成)
+  - [1. 生理功能：过氧化氢解毒、极长链脂肪酸 $`\beta`$-氧化与缩醛磷脂合成](#1-生理功能过氧化氢解毒极长链脂肪酸-beta-氧化与缩醛磷脂合成)
   - [2. PTS1 信号与折叠蛋白质转运](#2-pts1-信号与折叠蛋白质转运)
   - [3. 遗传缺陷疾病：泽尔韦格综合征 (Zellweger Syndrome)](#3-遗传缺陷疾病泽尔韦格综合征-zellweger-syndrome)
 - [五、核心考点总结与复习思考题 (Summary & Study Questions)](#五核心考点总结与复习思考题-summary--study-questions)
@@ -141,7 +141,7 @@ flowchart TD
 
 ### 1. 核心生理功能
 - 单层膜包裹的小细胞器，含有高浓度氧化酶与过氧化氢酶（形成特征性晶格状核心）；
-- **解毒作用**：氧化酶利用分子氧脱氢生成毒性 $\text{H}_2\text{O}_2$，过氧化氢酶立即催化 $2\text{H}_2\text{O}_2 \rightarrow 2\text{H}_2\text{O} + \text{O}_2$；
+- **解毒作用**：氧化酶利用分子氧脱氢生成毒性 $`\text{H}_2\text{O}_2`$，过氧化氢酶立即催化 $`2\text{H}_2\text{O}_2 \rightarrow 2\text{H}_2\text{O} + \text{O}_2`$；
 - **极长链脂肪酸 (VLCFA, $>C_{22}$) 的 $\beta$-氧化分解**；
 - **缩醛磷脂 (Plasmalogen) 的前体合成**：缩醛磷脂是构成大脑与心脏髓鞘的核心醚磷脂（占脑磷脂 80%）。
 
